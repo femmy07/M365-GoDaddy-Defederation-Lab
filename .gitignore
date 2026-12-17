@@ -1,0 +1,11 @@
+reports/
+private/
+*.csv
+*.json
+*.html
+!checklist-template.csv
+!sample/*.csv
+!sample/*.json
+!sample/*.html
+*.log
+.env
