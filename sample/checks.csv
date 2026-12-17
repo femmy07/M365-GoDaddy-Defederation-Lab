@@ -1,0 +1,18 @@
+Phase,Check,Owner,Status,Evidence
+Before,AccountValidated,Account owner,Pass,DEMO-01
+Before,IndependentContact,Account owner,Pass,DEMO-02
+Before,PlansActiveBeyondFiveBusinessDays,Billing,Pass,DEMO-03
+Before,AllDomainsReviewed,Tenant lead,Pass,DEMO-04
+Before,AdminSignInAndMFA,Identity lead,Pass,DEMO-05
+Before,ProofpointMX,Mail lead,Pending,
+Before,ArchiveDisposition,Records owner,NA,No archiving subscription in simulation
+Before,LicenceMapping,Billing,Pass,DEMO-08
+Before,RecoveryAndCommunications,Change lead,Pass,DEMO-09
+After,ProviderCompletion,Account owner,Pass,DEMO-10
+After,AdminAccessAndCredentialRotation,Identity lead,Pass,DEMO-11
+After,UserSignInAndMFA,Service desk,Pass,DEMO-12
+After,ReplacementLicences,Billing,Pass,DEMO-13
+After,MailFlowAndDelegation,Mail lead,Pass,DEMO-14
+After,CollaborationAndFiles,Workload lead,Pass,DEMO-15
+After,ArchiveAndRetention,Records owner,Pass,DEMO-16
+After,CustomerAcceptance,Change lead,Pass,DEMO-17
